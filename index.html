@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Scramble Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Word Scramble</h1>        
+        <!-- Live Stats Dashboard -->
+        <div class="stats-bar">
+            <div>Score: <span id="current-score" class="stat-highlight">0</span></div>
+            <div>High Score: <span id="high-score" class="stat-highlight">0</span></div>
+        </div>        
+        <!-- Level Selection Screen -->
+        <div id="setup-section" class="setup-section">
+            <label for="level-select">Choose Difficulty:</label>
+            <select id="level-select">
+                <option value="easy">Easy (30s timer)</option>
+                <option value="medium">Medium (25s timer)</option>
+                <option value="hard">Hard (20s timer)</option>
+                <option value="advance">Advance (15s timer)</option>
+            </select>
+            <button id="start-btn">Start Game</button>
+        </div>
+        <!-- Gameplay Screen -->
+        <div id="play-section" class="play-section hidden">
+            <div id="timer" class="timer-box">Time Left: --s</div>
+            <div id="scrambled-word" class="scrambled-word"></div>
+            <input type="text" id="user-input" placeholder="Type your guess here" autocomplete="off">
+            <button id="submit-btn">Submit Guess</button>
+            <button id="quit-btn" class="secondary-btn">Quit Game</button>
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
